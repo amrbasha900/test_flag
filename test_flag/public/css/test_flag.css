@@ -1,0 +1,24 @@
+.test-flag-enabled .navbar {
+  background-color: #f77b92;
+  border-color: #7a0015;
+}
+
+.test-flag-enabled .navbar .navbar-brand,
+.test-flag-enabled .navbar .navbar-nav > li > a,
+.test-flag-enabled .navbar .navbar-text,
+.test-flag-enabled .navbar .navbar-nav > li > a:hover,
+.test-flag-enabled .navbar .navbar-nav > li > a:focus {
+  color: #fff;
+}
+
+.test-flag-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #fff;
+  color: #fc395d;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}

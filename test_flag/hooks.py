@@ -25,8 +25,8 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/test_flag/css/test_flag.css"
-# app_include_js = "/assets/test_flag/js/test_flag.js"
+app_include_css = "/assets/test_flag/css/test_flag.css?v=3.0.0"
+app_include_js = "/assets/test_flag/js/test_flag.js?v=2.0.0"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/test_flag/css/test_flag.css"
